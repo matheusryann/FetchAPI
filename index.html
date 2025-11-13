@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cadastro de Clientes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Clientes</h1>
+
+  <section class="card">
+    <h2>Cadastrar Cliente</h2>
+    <form id="cliente-form">
+      <label>s
+        Nome:
+        <input type="text" id="nome" required />
+      </label>
+
+      <label>
+        E-mail:
+        <input type="email" id="email" required />
+      </label>
+
+      <button type="submit">Salvar</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Lista de Clientes</h2>
+    <ul id="lista-clientes"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
